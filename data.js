@@ -14,8 +14,7 @@ window.PORTFOLIO = {
     titre: "Chef de projet IA & No-Code",
     accroche: "8 ans en media & marketing",
     liens: [
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/chgeoffroy" },
-      { label: "GitHub", url: "https://github.com/Charly-cell" }
+      { label: "Mon profil LinkedIn", url: "https://www.linkedin.com/in/chgeoffroy" }
     ]
   },
   titres: {
@@ -57,90 +56,90 @@ window.PORTFOLIO = {
       id: "newsletter-n8n",
       categorie: "auto",
       visuel: "",           // optionnel : chemin d'une image du dépôt (ex. "images/newsletter.png")
-      titre: "La newsletter qui s'écrit en 3,3 secondes",
-      resume: "Un workflow n8n lit un blog public, demande à une IA de rédiger un brouillon de newsletter et le renvoie en un clic, pour une relecture humaine.",
+      titre: "Une newsletter rédigée en 3 secondes",
+      resume: "Un outil lit un blog public, demande à une IA d'écrire un brouillon de newsletter, puis me le renvoie en un clic. Un humain relit avant l'envoi.",
       outils: ["n8n", "Flux RSS", "API Gemini", "Remotion", "ElevenLabs", "CapCut"],
-      chiffre_cle: "3,3 s pour générer un brouillon (run mesuré le 21/10/2026)",
-      probleme: "Une équipe formation suit chaque semaine l'actualité IA et no-code pour sa newsletter. Lire les sources une par une prend du temps. La newsletter sort de façon irrégulière.",
-      objectif: "Produire en un clic un brouillon exploitable (objet, introduction, sélection avec liens, conclusion). Critère : workflow testé, reproductible avec des outils gratuits, et accompagné d'un cours pour débutants.",
+      chiffre_cle: "3,3 secondes pour obtenir un brouillon (test réel du 21/10/2026)",
+      probleme: "Une équipe formation suit chaque semaine l'actualité de l'IA et du no-code pour alimenter sa newsletter. Lire les sources une par une prend du temps, et la newsletter sort de façon irrégulière.",
+      objectif: "Obtenir en un clic un brouillon utilisable : un objet, une introduction, une sélection d'articles avec leurs liens et une conclusion. Condition : un outil testé, refaisable avec des outils gratuits, et expliqué dans un cours pour débutants.",
       strategie: [
-        "Déclencheur manuel : suffisant pour la démo et plus simple pour un débutant.",
-        "Flux RSS public : aucune authentification à configurer.",
-        "Limiter l'entrée à 5 articles et 4 champs : réduit le bruit et garde le workflow lisible.",
-        "Clé API stockée dans un credential, pas dans le workflow : le JSON exporté se partage sans fuite.",
-        "Relecture humaine avant envoi : l'IA peut ajouter des détails absents de la source.",
-        "Critères de contrôle plutôt qu'un texte à copier : le résultat change à chaque exécution."
+        "Un simple bouton pour lancer l'outil : suffisant pour la démonstration, et plus facile à comprendre pour un débutant.",
+        "Une source publique (un flux RSS, c'est la liste des derniers articles d'un site) : aucun mot de passe à configurer.",
+        "Seulement 5 articles et 4 informations par article : moins de bruit, et un outil qui reste lisible.",
+        "La clé d'accès à l'IA est rangée dans un coffre de l'outil, pas dans le scénario : on peut partager le scénario sans rien divulguer.",
+        "Un humain relit avant l'envoi : l'IA peut ajouter des détails absents de la source.",
+        "On vérifie le texte avec des critères plutôt qu'en le comparant à un modèle : il change à chaque fois."
       ],
       execution: [
-        "Cadrage du cas d'usage et du public : une équipe formation, des débutants sur n8n.",
-        "Construction du workflow en 7 nœuds : déclencheur manuel, lecture du flux RSS, filtre sur 5 articles, sélection de 4 champs, regroupement, appel à Gemini via API, extraction du brouillon.",
-        "Test réel et mesure du temps de génération le 21/10/2026 : 3,3 s.",
-        "Rédaction du cours en anglais, avec une section de défis d'auto-contrôle et un exemple de test.",
-        "Obstacle corrigé : retrait du cours de tout ce qui n'avait pas été testé (lignes de dépannage, durées, installation locale).",
-        "Vidéo de 1 min 35 en motion design (8 scènes, voix off, sous-titres anglais), après vérification qu'aucune clé ni e-mail n'apparaît à l'image."
+        "Cadrage du besoin et du public : une équipe formation, des débutants sur n8n (l'outil d'automatisation utilisé).",
+        "Construction du scénario en 7 étapes : un bouton de départ, la lecture du flux d'articles, un tri sur 5 articles, le choix de 4 informations, le regroupement, l'appel à l'IA Gemini, puis la récupération du brouillon.",
+        "Test réel et mesure du temps le 21/10/2026 : 3,3 secondes.",
+        "Rédaction d'un cours en anglais, avec des défis pour s'auto-contrôler et un exemple de test.",
+        "Problème corrigé : j'ai retiré du cours tout ce que je n'avais pas testé (conseils de dépannage, durées, installation sur ordinateur).",
+        "Vidéo d'1 min 35 en animation (8 scènes, voix off, sous-titres anglais), après avoir vérifié qu'aucune clé ni adresse e-mail n'apparaît à l'image."
       ],
       resultats: {
         note: "Données au 22/10/2026",
         mesures: [
-          { label: "Temps de génération du brouillon (run du 21/10/2026)", valeur: "3,3 s" },
-          { label: "Nœuds du workflow", valeur: "7" },
-          { label: "Articles lus par exécution", valeur: "5" },
-          { label: "Champs conservés par article", valeur: "4" },
-          { label: "Coût des outils (essai n8n gratuit, clé Gemini gratuite)", valeur: "0 €" },
+          { label: "Temps pour générer le brouillon (test du 21/10/2026)", valeur: "3,3 s" },
+          { label: "Étapes du scénario", valeur: "7" },
+          { label: "Articles lus à chaque lancement", valeur: "5" },
+          { label: "Informations gardées par article", valeur: "4" },
+          { label: "Coût des outils (essai gratuit n8n, clé Gemini gratuite)", valeur: "0 €" },
           { label: "Durée de la vidéo", valeur: "1 min 35" },
           { label: "Gain de temps par newsletter", valeur: "" }
         ]
       },
       enseignements: [
-        "J'avais prévu des lignes de dépannage et des durées dans le cours sans les avoir testées. Je les ai retirées : ne documenter que ce qui a été exécuté.",
-        "Le gain de temps n'a pas été mesuré, je ne l'affiche donc pas : un chiffre estimé n'est pas une preuve.",
-        "Une IA peut ajouter des détails absents de la source : chaque affirmation du brouillon doit être vérifiée.",
-        "Un résultat qui change à chaque run se vérifie avec des critères, pas par comparaison à un texte attendu."
+        "J'avais prévu dans le cours des conseils de dépannage et des durées sans les avoir testés. Je les ai retirés : je ne documente que ce que j'ai vraiment fait tourner.",
+        "Je n'ai pas mesuré le temps gagné, donc je ne l'affiche pas : un chiffre estimé n'est pas une preuve.",
+        "Une IA peut ajouter des détails qui ne sont pas dans la source : chaque affirmation du brouillon doit être vérifiée.",
+        "Un résultat qui change à chaque lancement se contrôle avec des critères, pas en le comparant à un texte attendu."
       ]
     },
     {
       publie: true,
       id: "cadrage-cas-pratique",
       categorie: "creation",
-    visuel: "",
-    titre: "Un contenu IA cadré en 1 jour, zéro chiffre sans source",
-      resume: "Cadrage d'un contenu IA multi-formats (clip, article, posts) avec une règle : aucun chiffre non sourcé.",
+      visuel: "",
+      titre: "Un contenu IA cadré en 1 jour, sans chiffre inventé",
+      resume: "Préparer en une journée une vidéo, un article et deux posts sur un même sujet, avec une règle simple : aucun chiffre sans source.",
       outils: ["Claude", "Obsidian", "Remotion (React/SVG)", "ffmpeg", "Make", "Google Agenda"],
-      chiffre_cle: "35 décisions validées en 1 jour, 0 chiffre non sourcé retenu",
-      probleme: "Un sujet imposé : pourquoi les projets IA restent bloqués au stade du pilote. Trois livrables à tenir (clip 60-90 s, plan d'article, 2 posts) avec des contenus cohérents entre eux. Les chiffres sur le sujet circulent sans source fiable.",
-      objectif: "Un clip vertical de 90 s maximum, un plan d'article et 2 idées de posts, tous alignés. Critère : chaque chiffre affiché renvoie à une source datée de la fiche sources.",
+      chiffre_cle: "35 décisions validées en 1 jour, 0 chiffre sans source retenu",
+      probleme: "Sujet imposé : pourquoi tant de projets IA restent bloqués au stade du test. Il fallait livrer trois contenus cohérents entre eux (une vidéo de 60 à 90 secondes, le plan d'un article, 2 posts). Et sur ce sujet, beaucoup de chiffres circulent sans source fiable.",
+      objectif: "Une vidéo verticale de 90 secondes maximum, un plan d'article et 2 idées de posts, tous alignés. Condition : chaque chiffre affiché renvoie à une source datée, listée dans un document de sources.",
       strategie: [
-        "Angle hybride : accroche « ce n'est pas la technique », preuve par un cas avant/après. Il relie le diagnostic à une preuve concrète.",
-        "Une fiche sources unique, avec URL, date et échantillon. Aucun chiffre ne passe dans le script sans y figurer.",
-        "Le gain de ~50 % est affiché « exemple illustratif », pas comme une mesure. L'hypothèse reste visible.",
-        "Format 9:16, voix off sur visuels codés (données fictives étiquetées). Seul le hook est filmé, pour tenir le délai.",
-        "Une seule ressource à télécharger, identique dans la vidéo, le post et l'article, pour garder la cohérence."
+        "Un angle mixte : une accroche (« ce n'est pas la technique qui bloque ») puis une preuve avec un cas avant/après. Cela relie le constat à du concret.",
+        "Un seul document de sources, avec le lien, la date et la taille de l'échantillon. Aucun chiffre n'entre dans le script sans y figurer.",
+        "Le gain d'environ 50 % est présenté comme « exemple illustratif », pas comme une mesure : l'hypothèse reste visible.",
+        "Format vertical, voix off sur des visuels créés par code (données fictives indiquées comme telles). Seule l'accroche est filmée, pour tenir le délai.",
+        "Une seule ressource à télécharger, identique dans la vidéo, le post et l'article, pour rester cohérent."
       ],
       execution: [
-        "Lecture du brief, puis tri des chiffres : 6 retenus et sourcés, 2 écartés (un chiffre sans source, une étude contestée).",
-        "Cadrage v1 : angle, format 1:1, mix face caméra et voix off.",
-        "Obstacle corrigé : la v1 citait un « 80 % » sans source et un « 50 % mesuré ». Les deux ont été retirés ou requalifiés avant d'écrire le script.",
-        "Script v4 : 8 segments, 187 mots, 1:13 à 1:24, en tableau à 2 colonnes (dit / à l'écran).",
-        "Cadrage révisé : 9:16 au lieu de 1:1, voix off au lieu du mix. Les versions remplacées sont archivées.",
-        "Plan de production daté : tournage du hook, nettoyage audio, storyboard à valider, génération du MP4, contrôle et envoi."
+        "Lecture du brief, puis tri des chiffres : 6 gardés avec leur source, 2 écartés (un sans source, une étude contestée).",
+        "Première version du cadrage : angle, format carré, mélange de face caméra et de voix off.",
+        "Problème corrigé : cette première version citait un « 80 % » sans source et un « 50 % mesuré ». Les deux ont été retirés ou requalifiés avant d'écrire le script.",
+        "Quatrième version du script : 8 séquences, 187 mots, entre 1 min 13 et 1 min 24, présentées en deux colonnes (ce qui est dit / ce qui est affiché).",
+        "Cadrage révisé : format vertical au lieu de carré, voix off au lieu du mélange. Les versions remplacées sont archivées.",
+        "Planning daté : tournage de l'accroche, nettoyage du son, storyboard à valider, création de la vidéo, contrôle, envoi."
       ],
       resultats: {
         note: "Données au 23/10/2026",
         mesures: [
           { label: "Décisions de cadrage validées", valeur: "35" },
-          { label: "Chiffres externes sourcés (fiche sources)", valeur: "6" },
+          { label: "Chiffres externes gardés avec leur source", valeur: "6" },
           { label: "Chiffres écartés faute de source fiable", valeur: "2" },
-          { label: "Script v4 : segments / mots", valeur: "8 / 187" },
-          { label: "Durée visée du clip", valeur: "1:13 à 1:24 (max 90 s)" },
-          { label: "Versions de cadrage archivées", valeur: "3" },
-          { label: "Sessions de travail planifiées", valeur: "9" }
+          { label: "Script final : séquences / mots", valeur: "8 / 187" },
+          { label: "Durée visée de la vidéo", valeur: "1:13 à 1:24 (max 90 s)" },
+          { label: "Versions du cadrage archivées", valeur: "3" },
+          { label: "Séances de travail planifiées", valeur: "9" }
         ]
       },
       enseignements: [
-        "Erreur : un chiffre sans source (« 80 % ») avait été retenu dans le premier cadrage. Leçon : vérifier la source avant d'écrire, pas après.",
-        "Erreur : une hypothèse (« 50 % ») était présentée comme mesurée. Leçon : étiqueter hypothèse et mesure dès la première version.",
-        "Erreur : le planning attribuait à tort le codage des visuels à l'humain. Leçon : écrire qui fait quoi dans le plan.",
-        "Archiver chaque version remplacée a permis de retracer les corrections."
+        "Erreur : un chiffre sans source (« 80 % ») avait été gardé dans le premier cadrage. Leçon : vérifier la source avant d'écrire, pas après.",
+        "Erreur : une hypothèse (« 50 % ») était présentée comme une mesure. Leçon : dire dès la première version ce qui est une hypothèse et ce qui est mesuré.",
+        "Erreur : le planning attribuait à tort la création des visuels à l'humain. Leçon : écrire qui fait quoi dans le plan.",
+        "Archiver chaque version remplacée a permis de retrouver l'origine des corrections."
       ]
     },
     {
@@ -148,40 +147,40 @@ window.PORTFOLIO = {
       id: "pcabuilder",
       categorie: "ia",
       visuel: "",
-      titre: "Un copilote IA qui fiabilise le bilan de campagne : 97 % de chiffres justes",
-      resume: "Prototype IA qui consolide les reportings des experts média, contrôle les chiffres et pré-remplit le bilan client.",
+      titre: "Un assistant IA qui fiabilise le bilan de campagne pub",
+      resume: "Un prototype qui rassemble les rapports des équipes média, vérifie les chiffres et pré-remplit le bilan envoyé au client.",
       outils: ["Python", "Streamlit", "API LLM Mistral", "python-pptx", "openpyxl", "pytest + GitHub Actions"],
-      chiffre_cle: "97 % des chiffres conformes au bilan final réel de la campagne de référence",
-      probleme: "Le bilan de fin de campagne est recopié à la main depuis des Excel vers un PowerPoint. Résultat : erreurs d'agrégation, données oubliées, écarts vus trop tard, commentaires écrits dans l'urgence.",
-      objectif: "Produire un bilan pré-rempli et contrôlé, sans aucune valeur inventée. Critère : au moins 90 % des chiffres identiques au bilan final réel, ou avec un écart expliqué.",
+      chiffre_cle: "97 % des chiffres identiques au vrai bilan final de la campagne testée",
+      probleme: "À la fin d'une campagne, le bilan est recopié à la main depuis plusieurs fichiers Excel vers un PowerPoint. Résultat : des erreurs d'addition, des données oubliées, des écarts découverts trop tard et des commentaires écrits dans l'urgence.",
+      objectif: "Obtenir un bilan pré-rempli et contrôlé, sans aucune valeur inventée. Condition : au moins 90 % des chiffres identiques au vrai bilan final, ou avec un écart expliqué.",
       strategie: [
-        "Calcul déterministe par le code, IA réservée à la lecture et à la rédaction : un chiffre faux devant le client n'est pas acceptable.",
-        "L'IA n'écrit que des jetons ({{social.ctr}}), remplacés ensuite par les valeurs calculées : aucun chiffre halluciné possible.",
-        "Chaque valeur garde sa source (fichier, onglet, ligne, colonne) : l'utilisateur vérifie en un clic.",
-        "Une donnée manquante reste « À fournir », jamais zéro : l'écart reste visible.",
-        "Des contrats de données posés avant le code : 4 lots développés en parallèle sans conflit."
+        "Les calculs sont faits par le programme, jamais par l'IA. L'IA lit les fichiers et rédige les commentaires : un chiffre faux devant le client n'est pas acceptable.",
+        "L'IA n'écrit que des emplacements (par exemple {{social.ctr}}), remplacés ensuite par les valeurs calculées : elle ne peut pas inventer de chiffre.",
+        "Chaque valeur garde son origine (fichier, onglet, ligne, colonne) : l'utilisateur la vérifie en un clic.",
+        "Une donnée manquante reste marquée « À fournir », jamais remplacée par zéro : l'écart reste visible.",
+        "Les règles de format des données sont fixées avant d'écrire le code : 4 morceaux du projet ont pu être développés en parallèle sans conflit."
       ],
       execution: [
-        "Cadrage : carte du processus, 5 idées IA notées, concept validé (pré-remplir, contrôler, rédiger).",
-        "Lot de contrats : modèle de données, garde-fous, CI, tests sur 3 campagnes fictives.",
-        "Mon lot : calcul des KPI, contrôles de cohérence, export PowerPoint, rapport de conformité.",
-        "Obstacle : le taux de complétion vidéo sortait à 9,5 % contre 69 % dans la source. Analyse : la source mélangeait deux bases de calcul. Base unique retenue, affichée en note, écart signalé comme expliqué.",
-        "Déploiement de la démo en ligne, puis 2 passes de revue du parcours complet avant le gel du code."
+        "Cadrage : carte du processus actuel, 5 idées d'IA notées, concept retenu (pré-remplir, contrôler, rédiger).",
+        "Socle commun : modèle de données, garde-fous, vérifications automatiques, tests sur 3 campagnes fictives.",
+        "Ma partie : calcul des indicateurs, contrôles de cohérence, export PowerPoint, rapport de conformité.",
+        "Problème rencontré : le taux de visionnage complet d'une vidéo sortait à 9,5 % au lieu de 69 % dans la source. Cause : la source mélangeait deux façons de calculer. J'ai gardé une seule méthode, affichée en note, et l'écart est signalé comme expliqué.",
+        "Mise en ligne de la démo, puis 2 relectures complètes du parcours avant de figer le code."
       ],
       resultats: {
         note: "Données au 03/12/2026",
         mesures: [
-          { label: "Conformité au bilan final réel (campagne de référence)", valeur: "97 % (87,3 % avant correctifs)" },
-          { label: "Tests automatiques au vert", valeur: "527" },
-          { label: "Formats de fichiers lus automatiquement", valeur: "15" },
-          { label: "Contrôles automatiques après chaque dépôt", valeur: "15" },
-          { label: "Campagnes fictives consolidées sans code spécifique", valeur: "3" }
+          { label: "Chiffres identiques au vrai bilan final (campagne de référence)", valeur: "97 % (87,3 % avant corrections)" },
+          { label: "Tests automatiques réussis", valeur: "527" },
+          { label: "Types de fichiers lus automatiquement", valeur: "15" },
+          { label: "Vérifications automatiques à chaque modification", valeur: "15" },
+          { label: "Campagnes fictives traitées sans code spécifique", valeur: "3" }
         ]
       },
       enseignements: [
-        "Erreur : un secret mal saisi (un jeton d'un autre service à la place de la clé du LLM) a provoqué une erreur 401 en ligne. Leçon : tester chaque secret au déploiement et prévoir un mode démo sans IA.",
-        "Erreur : une page de validation enregistrait les textes avec le mauvais statut, donc l'export n'aurait rien écrit. Leçon : tester le parcours complet jusqu'au fichier final, pas seulement chaque module.",
-        "Un écart de chiffre n'est pas forcément un bug : remonter à la définition du KPI avant de corriger le code."
+        "Erreur : un mot de passe mal saisi (celui d'un autre service à la place de la clé de l'IA) a bloqué l'outil en ligne. Leçon : tester chaque clé dès la mise en ligne et prévoir un mode démo sans IA.",
+        "Erreur : une page de validation enregistrait les textes avec le mauvais statut, donc l'export n'aurait rien écrit. Leçon : tester le parcours complet jusqu'au fichier final, pas seulement chaque morceau.",
+        "Un écart de chiffre n'est pas forcément un bug : il faut d'abord comprendre comment l'indicateur est défini avant de corriger le code."
       ]
     }
   ]
