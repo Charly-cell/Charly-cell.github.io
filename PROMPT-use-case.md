@@ -15,6 +15,9 @@ Format de sortie : un bloc JavaScript à coller dans le tableau `cas` de `data.j
 ```js
 {
   publie: true,
+  id: "",               // slug court, ex. "newsletter-n8n"
+  categorie: "",        // famille dominante : ia | auto | creation | data
+  visuel: "",           // optionnel : "images/xxx.png", sinon visuel généré
   titre: "",            // verbe + résultat, 10 mots max
   resume: "",           // 1 phrase : ce que ça fait et pour qui
   outils: [],           // 3 à 6 outils réellement utilisés
