@@ -80,6 +80,49 @@ window.PORTFOLIO = {
         "Une IA peut ajouter des détails absents de la source : chaque affirmation du brouillon doit être vérifiée.",
         "Un résultat qui change à chaque run se vérifie avec des critères, pas par comparaison à un texte attendu."
       ]
+    },
+    {
+      publie: true,
+      id: "cadrage-cas-pratique",
+      titre: "Cadrer un cas pratique vidéo, article et posts en un jour",
+      resume: "Cadrage d'un contenu IA multi-formats (clip, article, posts) avec une règle : aucun chiffre non sourcé.",
+      outils: ["Claude", "Obsidian", "Remotion (React/SVG)", "ffmpeg", "Make", "Google Agenda"],
+      chiffre_cle: "35 décisions validées en 1 jour, 0 chiffre non sourcé retenu",
+      probleme: "Un sujet imposé : pourquoi les projets IA restent bloqués au stade du pilote. Trois livrables à tenir (clip 60-90 s, plan d'article, 2 posts) avec des contenus cohérents entre eux. Les chiffres sur le sujet circulent sans source fiable.",
+      objectif: "Un clip vertical de 90 s maximum, un plan d'article et 2 idées de posts, tous alignés. Critère : chaque chiffre affiché renvoie à une source datée de la fiche sources.",
+      strategie: [
+        "Angle hybride : accroche « ce n'est pas la technique », preuve par un cas avant/après. Il relie le diagnostic à une preuve concrète.",
+        "Une fiche sources unique, avec URL, date et échantillon. Aucun chiffre ne passe dans le script sans y figurer.",
+        "Le gain de ~50 % est affiché « exemple illustratif », pas comme une mesure. L'hypothèse reste visible.",
+        "Format 9:16, voix off sur visuels codés (données fictives étiquetées). Seul le hook est filmé, pour tenir le délai.",
+        "Une seule ressource à télécharger, identique dans la vidéo, le post et l'article, pour garder la cohérence."
+      ],
+      execution: [
+        "Lecture du brief, puis tri des chiffres : 6 retenus et sourcés, 2 écartés (un chiffre sans source, une étude contestée).",
+        "Cadrage v1 : angle, format 1:1, mix face caméra et voix off.",
+        "Obstacle corrigé : la v1 citait un « 80 % » sans source et un « 50 % mesuré ». Les deux ont été retirés ou requalifiés avant d'écrire le script.",
+        "Script v4 : 8 segments, 187 mots, 1:13 à 1:24, en tableau à 2 colonnes (dit / à l'écran).",
+        "Cadrage révisé : 9:16 au lieu de 1:1, voix off au lieu du mix. Les versions remplacées sont archivées.",
+        "Plan de production daté : tournage du hook, nettoyage audio, storyboard à valider, génération du MP4, contrôle et envoi."
+      ],
+      resultats: {
+        note: "Données au 23/10/2026",
+        mesures: [
+          { label: "Décisions de cadrage validées", valeur: "35" },
+          { label: "Chiffres externes sourcés (fiche sources)", valeur: "6" },
+          { label: "Chiffres écartés faute de source fiable", valeur: "2" },
+          { label: "Script v4 : segments / mots", valeur: "8 / 187" },
+          { label: "Durée visée du clip", valeur: "1:13 à 1:24 (max 90 s)" },
+          { label: "Versions de cadrage archivées", valeur: "3" },
+          { label: "Sessions de travail planifiées", valeur: "9" }
+        ]
+      },
+      enseignements: [
+        "Erreur : un chiffre sans source (« 80 % ») avait été retenu dans le premier cadrage. Leçon : vérifier la source avant d'écrire, pas après.",
+        "Erreur : une hypothèse (« 50 % ») était présentée comme mesurée. Leçon : étiqueter hypothèse et mesure dès la première version.",
+        "Erreur : le planning attribuait à tort le codage des visuels à l'humain. Leçon : écrire qui fait quoi dans le plan.",
+        "Archiver chaque version remplacée a permis de retracer les corrections."
+      ]
     }
   ]
 };
