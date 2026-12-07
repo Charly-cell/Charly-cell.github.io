@@ -38,24 +38,48 @@ window.PORTFOLIO = {
   ],
   cas: [
     {
-      publie: false,
-      id: "",               // optionnel : mot court pour l'adresse de la page (ex. "prospection")
-      titre: "Titre du cas d'usage",
-      resume: "Une phrase : ce que le projet fait et pour qui.",
-      outils: ["Claude Code", "Python"],
-      chiffre_cle: "ex. 92 emails envoyés, 0 doublon",
-      probleme: "Quelle situation posait problème, pour qui, avec quel coût ?",
-      objectif: "Quel résultat précis visait-on, et comment le mesurer ?",
-      strategie: ["Choix d'approche 1", "Choix d'approche 2", "Pourquoi ces choix"],
-      execution: ["Étape réalisée 1", "Étape réalisée 2", "Obstacle rencontré et correction"],
+      publie: true,
+      id: "newsletter-n8n",
+      titre: "Générer un brouillon de newsletter en 3 secondes avec n8n",
+      resume: "Un workflow n8n lit un blog public, demande à une IA de rédiger un brouillon de newsletter et le renvoie en un clic, pour une relecture humaine.",
+      outils: ["n8n", "Flux RSS", "API Gemini", "Remotion", "ElevenLabs", "CapCut"],
+      chiffre_cle: "3,3 s pour générer un brouillon (run mesuré le 21/10/2026)",
+      probleme: "Une équipe formation suit chaque semaine l'actualité IA et no-code pour sa newsletter. Lire les sources une par une prend du temps. La newsletter sort de façon irrégulière.",
+      objectif: "Produire en un clic un brouillon exploitable (objet, introduction, sélection avec liens, conclusion). Critère : workflow testé, reproductible avec des outils gratuits, et accompagné d'un cours pour débutants.",
+      strategie: [
+        "Déclencheur manuel : suffisant pour la démo et plus simple pour un débutant.",
+        "Flux RSS public : aucune authentification à configurer.",
+        "Limiter l'entrée à 5 articles et 4 champs : réduit le bruit et garde le workflow lisible.",
+        "Clé API stockée dans un credential, pas dans le workflow : le JSON exporté se partage sans fuite.",
+        "Relecture humaine avant envoi : l'IA peut ajouter des détails absents de la source.",
+        "Critères de contrôle plutôt qu'un texte à copier : le résultat change à chaque exécution."
+      ],
+      execution: [
+        "Cadrage du cas d'usage et du public : une équipe formation, des débutants sur n8n.",
+        "Construction du workflow en 7 nœuds : déclencheur manuel, lecture du flux RSS, filtre sur 5 articles, sélection de 4 champs, regroupement, appel à Gemini via API, extraction du brouillon.",
+        "Test réel et mesure du temps de génération le 21/10/2026 : 3,3 s.",
+        "Rédaction du cours en anglais, avec une section de défis d'auto-contrôle et un exemple de test.",
+        "Obstacle corrigé : retrait du cours de tout ce qui n'avait pas été testé (lignes de dépannage, durées, installation locale).",
+        "Vidéo de 1 min 35 en motion design (8 scènes, voix off, sous-titres anglais), après vérification qu'aucune clé ni e-mail n'apparaît à l'image."
+      ],
       resultats: {
-        note: "Données au JJ/MM/AAAA",
+        note: "Données au 22/10/2026",
         mesures: [
-          { label: "Indicateur 1", valeur: "valeur" },
-          { label: "Indicateur 2", valeur: "valeur" }
+          { label: "Temps de génération du brouillon (run du 21/10/2026)", valeur: "3,3 s" },
+          { label: "Nœuds du workflow", valeur: "7" },
+          { label: "Articles lus par exécution", valeur: "5" },
+          { label: "Champs conservés par article", valeur: "4" },
+          { label: "Coût des outils (essai n8n gratuit, clé Gemini gratuite)", valeur: "0 €" },
+          { label: "Durée de la vidéo", valeur: "1 min 35" },
+          { label: "Gain de temps par newsletter", valeur: "" }
         ]
       },
-      enseignements: ["Ce que je referais", "Ce que je ferais autrement"]
+      enseignements: [
+        "J'avais prévu des lignes de dépannage et des durées dans le cours sans les avoir testées. Je les ai retirées : ne documenter que ce qui a été exécuté.",
+        "Le gain de temps n'a pas été mesuré, je ne l'affiche donc pas : un chiffre estimé n'est pas une preuve.",
+        "Une IA peut ajouter des détails absents de la source : chaque affirmation du brouillon doit être vérifiée.",
+        "Un résultat qui change à chaque run se vérifie avec des critères, pas par comparaison à un texte attendu."
+      ]
     }
   ]
 };
