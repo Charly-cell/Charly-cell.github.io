@@ -178,7 +178,6 @@ window.PORTFOLIO = {
         ]
       },
       enseignements: [
-        "Erreur : un mot de passe mal saisi (celui d'un autre service à la place de la clé de l'IA) a bloqué l'outil en ligne. Leçon : tester chaque clé dès la mise en ligne et prévoir un mode démo sans IA.",
         "Erreur : une page de validation enregistrait les textes avec le mauvais statut, donc l'export n'aurait rien écrit. Leçon : tester le parcours complet jusqu'au fichier final, pas seulement chaque morceau.",
         "Un écart de chiffre n'est pas forcément un bug : il faut d'abord comprendre comment l'indicateur est défini avant de corriger le code."
       ]
