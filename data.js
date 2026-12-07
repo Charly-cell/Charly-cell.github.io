@@ -30,6 +30,21 @@ window.PORTFOLIO = {
       enseignements: "Enseignements"
     }
   },
+  /* Thème couleur : chaque outil appartient à une famille, la famille donne la couleur.
+     clair / sombre = couleur du texte des balises en mode clair / mode sombre.
+     fond = couleur profonde des visuels (identique dans les deux modes). */
+  categories: {
+    ia:       { nom: "Cerveau IA",         clair: "#6d28d9", sombre: "#c4b5fd", fond: "#5b21b6", fond2: "#a78bfa" },
+    auto:     { nom: "Pilote automatique", clair: "#1d4ed8", sombre: "#93b4ff", fond: "#1e40af", fond2: "#60a5fa" },
+    creation: { nom: "Atelier créa",       clair: "#c2410c", sombre: "#fdba74", fond: "#9a3412", fond2: "#fb923c" },
+    data:     { nom: "Carburant data",     clair: "#047857", sombre: "#6ee7b7", fond: "#065f46", fond2: "#34d399" }
+  },
+  outils_categories: {
+    "n8n": "auto", "Make": "auto", "Google Agenda": "auto", "YAMM": "auto",
+    "Claude": "ia", "Claude Code": "ia", "API Gemini": "ia", "ElevenLabs": "ia",
+    "Remotion": "creation", "Remotion (React/SVG)": "creation", "ffmpeg": "creation", "CapCut": "creation",
+    "Flux RSS": "data", "Obsidian": "data", "Python": "data", "openpyxl": "data", "Google Sheets": "data", "Apollo": "data", "Streamlit": "data", "API LLM Mistral": "ia", "python-pptx": "creation", "pytest + GitHub Actions": "auto"
+  },
   apropos: [
     "**8 ans de media et marketing** : pilotage de budgets et d'équipes en agence, du brief à la mesure des résultats.",
     "**Reconversion en chef de projet IA & no-code** : bootcamp Oreegami (400 h : IA générative, automatisation, API, no-code).",
@@ -40,7 +55,9 @@ window.PORTFOLIO = {
     {
       publie: true,
       id: "newsletter-n8n",
-      titre: "Générer un brouillon de newsletter en 3 secondes avec n8n",
+      categorie: "auto",
+      visuel: "",           // optionnel : chemin d'une image du dépôt (ex. "images/newsletter.png")
+      titre: "La newsletter qui s'écrit en 3,3 secondes",
       resume: "Un workflow n8n lit un blog public, demande à une IA de rédiger un brouillon de newsletter et le renvoie en un clic, pour une relecture humaine.",
       outils: ["n8n", "Flux RSS", "API Gemini", "Remotion", "ElevenLabs", "CapCut"],
       chiffre_cle: "3,3 s pour générer un brouillon (run mesuré le 21/10/2026)",
@@ -84,7 +101,9 @@ window.PORTFOLIO = {
     {
       publie: true,
       id: "cadrage-cas-pratique",
-      titre: "Cadrer un cas pratique vidéo, article et posts en un jour",
+      categorie: "creation",
+    visuel: "",
+    titre: "Un contenu IA cadré en 1 jour, zéro chiffre sans source",
       resume: "Cadrage d'un contenu IA multi-formats (clip, article, posts) avec une règle : aucun chiffre non sourcé.",
       outils: ["Claude", "Obsidian", "Remotion (React/SVG)", "ffmpeg", "Make", "Google Agenda"],
       chiffre_cle: "35 décisions validées en 1 jour, 0 chiffre non sourcé retenu",
@@ -127,7 +146,9 @@ window.PORTFOLIO = {
     {
       publie: true,
       id: "pcabuilder",
-      titre: "Fiabiliser un bilan de campagne média avec un copilote IA",
+      categorie: "ia",
+      visuel: "",
+      titre: "Un copilote IA qui fiabilise le bilan de campagne : 97 % de chiffres justes",
       resume: "Prototype IA qui consolide les reportings des experts média, contrôle les chiffres et pré-remplit le bilan client.",
       outils: ["Python", "Streamlit", "API LLM Mistral", "python-pptx", "openpyxl", "pytest + GitHub Actions"],
       chiffre_cle: "97 % des chiffres conformes au bilan final réel de la campagne de référence",
