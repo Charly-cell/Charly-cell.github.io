@@ -46,7 +46,7 @@ window.PORTFOLIO = {
   },
   apropos: [
     "**8 ans de media et marketing** : pilotage de budgets et d'équipes en agence, du brief à la mesure des résultats.",
-    "**Reconversion en chef de projet IA & no-code** : bootcamp Oreegami (400 h : IA générative, automatisation, API, no-code).",
+    "**Double compétence en média et en IA / no-code** : bootcamp Oreegami (400 h : IA générative, automatisation, API, no-code).",
     "**Je construis pour de vrai** : chaque cas ci-dessous est un système conçu avec Claude Code et utilisé sur un besoin réel.",
     "**Traducteur tech-métier** : mettre l'IA et l'automatisation au service des équipes métiers, avec des résultats mesurés."
   ],
