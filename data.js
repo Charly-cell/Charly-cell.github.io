@@ -123,6 +123,45 @@ window.PORTFOLIO = {
         "Erreur : le planning attribuait à tort le codage des visuels à l'humain. Leçon : écrire qui fait quoi dans le plan.",
         "Archiver chaque version remplacée a permis de retracer les corrections."
       ]
+    },
+    {
+      publie: true,
+      id: "pcabuilder",
+      titre: "Fiabiliser un bilan de campagne média avec un copilote IA",
+      resume: "Prototype IA qui consolide les reportings des experts média, contrôle les chiffres et pré-remplit le bilan client.",
+      outils: ["Python", "Streamlit", "API LLM Mistral", "python-pptx", "openpyxl", "pytest + GitHub Actions"],
+      chiffre_cle: "97 % des chiffres conformes au bilan final réel de la campagne de référence",
+      probleme: "Le bilan de fin de campagne est recopié à la main depuis des Excel vers un PowerPoint. Résultat : erreurs d'agrégation, données oubliées, écarts vus trop tard, commentaires écrits dans l'urgence.",
+      objectif: "Produire un bilan pré-rempli et contrôlé, sans aucune valeur inventée. Critère : au moins 90 % des chiffres identiques au bilan final réel, ou avec un écart expliqué.",
+      strategie: [
+        "Calcul déterministe par le code, IA réservée à la lecture et à la rédaction : un chiffre faux devant le client n'est pas acceptable.",
+        "L'IA n'écrit que des jetons ({{social.ctr}}), remplacés ensuite par les valeurs calculées : aucun chiffre halluciné possible.",
+        "Chaque valeur garde sa source (fichier, onglet, ligne, colonne) : l'utilisateur vérifie en un clic.",
+        "Une donnée manquante reste « À fournir », jamais zéro : l'écart reste visible.",
+        "Des contrats de données posés avant le code : 4 lots développés en parallèle sans conflit."
+      ],
+      execution: [
+        "Cadrage : carte du processus, 5 idées IA notées, concept validé (pré-remplir, contrôler, rédiger).",
+        "Lot de contrats : modèle de données, garde-fous, CI, tests sur 3 campagnes fictives.",
+        "Mon lot : calcul des KPI, contrôles de cohérence, export PowerPoint, rapport de conformité.",
+        "Obstacle : le taux de complétion vidéo sortait à 9,5 % contre 69 % dans la source. Analyse : la source mélangeait deux bases de calcul. Base unique retenue, affichée en note, écart signalé comme expliqué.",
+        "Déploiement de la démo en ligne, puis 2 passes de revue du parcours complet avant le gel du code."
+      ],
+      resultats: {
+        note: "Données au 03/12/2026",
+        mesures: [
+          { label: "Conformité au bilan final réel (campagne de référence)", valeur: "97 % (87,3 % avant correctifs)" },
+          { label: "Tests automatiques au vert", valeur: "527" },
+          { label: "Formats de fichiers lus automatiquement", valeur: "15" },
+          { label: "Contrôles automatiques après chaque dépôt", valeur: "15" },
+          { label: "Campagnes fictives consolidées sans code spécifique", valeur: "3" }
+        ]
+      },
+      enseignements: [
+        "Erreur : un secret mal saisi (un jeton d'un autre service à la place de la clé du LLM) a provoqué une erreur 401 en ligne. Leçon : tester chaque secret au déploiement et prévoir un mode démo sans IA.",
+        "Erreur : une page de validation enregistrait les textes avec le mauvais statut, donc l'export n'aurait rien écrit. Leçon : tester le parcours complet jusqu'au fichier final, pas seulement chaque module.",
+        "Un écart de chiffre n'est pas forcément un bug : remonter à la définition du KPI avant de corriger le code."
+      ]
     }
   ]
 };
