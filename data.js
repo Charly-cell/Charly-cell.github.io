@@ -157,7 +157,7 @@ window.PORTFOLIO = {
         mesures: [
           { label: "des chiffres identiques au bilan final", valeur: "97 %" },
           { label: "tests automatiques réussis", valeur: "527" },
-          { label: "types de fichiers lus", valeur: "15" }
+          { label: "campagnes fictives traitées", valeur: "3" }
         ]
       },
       enseignements: [
