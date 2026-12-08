@@ -78,10 +78,9 @@ window.PORTFOLIO = {
       resultats: {
         note: "Données au 22/10/2026",
         mesures: [
-          { label: "Temps pour générer le brouillon (test du 21/10/2026)", valeur: "3,3 s" },
-          { label: "Articles lus à chaque lancement", valeur: "5" },
-          { label: "Coût des outils (essai gratuit n8n, accès Gemini gratuit)", valeur: "0 €" },
-          { label: "Durée de la vidéo", valeur: "1 min 35" }
+          { label: "pour générer un brouillon", valeur: "3,3 s" },
+          { label: "coût des outils", valeur: "0 €" },
+          { label: "articles lus par lancement", valeur: "5" }
         ]
       },
       enseignements: [
@@ -117,9 +116,9 @@ window.PORTFOLIO = {
       resultats: {
         note: "Données au 23/10/2026",
         mesures: [
-          { label: "Décisions de cadrage validées", valeur: "35" },
-          { label: "Chiffres externes gardés avec leur source", valeur: "6" },
-          { label: "Chiffres écartés faute de source fiable", valeur: "2" }
+          { label: "décisions validées en 1 jour", valeur: "35" },
+          { label: "chiffres gardés, tous sourcés", valeur: "6" },
+          { label: "chiffres écartés, source douteuse", valeur: "2" }
         ]
       },
       enseignements: [
@@ -156,10 +155,9 @@ window.PORTFOLIO = {
       resultats: {
         note: "Données au 03/12/2026",
         mesures: [
-          { label: "Chiffres identiques au vrai bilan final (campagne de référence)", valeur: "97 %" },
-          { label: "Tests automatiques réussis", valeur: "527" },
-          { label: "Types de fichiers lus automatiquement", valeur: "15" },
-          { label: "Campagnes fictives traitées sans code spécifique", valeur: "3" }
+          { label: "des chiffres identiques au bilan final", valeur: "97 %" },
+          { label: "tests automatiques réussis", valeur: "527" },
+          { label: "types de fichiers lus", valeur: "15" }
         ]
       },
       enseignements: [
