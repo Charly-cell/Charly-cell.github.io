@@ -42,7 +42,7 @@ window.PORTFOLIO = {
     "n8n": "auto", "Make": "auto", "Google Agenda": "auto", "YAMM": "auto",
     "Claude": "ia", "Claude Code": "ia", "API Gemini": "ia", "ElevenLabs": "ia",
     "Remotion": "creation", "ffmpeg": "creation", "CapCut": "creation",
-    "Flux RSS": "data", "Obsidian": "data", "Python": "data", "openpyxl": "data", "Google Sheets": "data", "Apollo": "data", "Streamlit": "data", "API LLM Mistral": "ia", "python-pptx": "creation", "pytest + GitHub Actions": "auto"
+    "Flux RSS": "data", "Obsidian": "data", "Python": "data", "openpyxl": "data", "Google Sheets": "data", "Apollo": "data", "Streamlit": "data", "API LLM Mistral": "ia", "python-pptx": "creation", "pytest + GitHub Actions": "auto", "Node.js": "data", "Airtable": "data", "Clerk": "auto", "Google Gemini": "ia", "Render": "auto"
   },
   apropos: [
     "**8 ans de media et marketing** : pilotage de budgets et d'équipes en agence, du brief à la mesure des résultats.",
@@ -53,40 +53,43 @@ window.PORTFOLIO = {
   cas: [
     {
       publie: true,
-      id: "newsletter-n8n",
+      id: "kairos",
       categorie: "auto",
-      visuel: "",           // optionnel : chemin d'une image du dépôt (ex. "images/newsletter.png")
-      titre: "Une newsletter rédigée en 3 secondes",
-      resume: "Un outil lit un blog public, demande à une IA d'écrire un brouillon de newsletter, puis me le renvoie en un clic. Un humain relit avant l'envoi.",
-      outils: ["n8n", "Flux RSS", "API Gemini", "Remotion", "ElevenLabs", "CapCut"],
-      chiffre_cle: "3,3 secondes pour obtenir un brouillon (test réel du 21/10/2026)",
-      probleme: "Une équipe formation suit chaque semaine l'actualité de l'IA et du no-code pour alimenter sa newsletter. Lire les sources une par une prend du temps, et la newsletter sort de façon irrégulière.",
-      objectif: "Obtenir en un clic un brouillon utilisable : un objet, une introduction, une sélection d'articles avec leurs liens et une conclusion. Condition : un outil testé, refaisable avec des outils gratuits, et expliqué dans un cours pour débutants.",
+      visuel: "",           // optionnel : chemin d'une image du dépôt (ex. "images/kairos.png")
+      titre: "Transformer la veille Tech & IA en posts LinkedIn publiés",
+      resume: "Une application web qui trie les actualités Tech & IA, conseille le bon moment pour publier et rédige le post LinkedIn avec l'IA.",
+      outils: ["Node.js", "Airtable", "Make", "Clerk", "Google Gemini", "Render"],
+      chiffre_cle: "23 jours entre le premier jour de code et la 1re publication LinkedIn réelle",
+      probleme: "Suivre l'actualité Tech & IA prend du temps. Choisir quoi publier, sous quel angle et quand en prend encore plus. Résultat : les posts sortent quand le sujet est déjà saturé.",
+      objectif: "Passer d'une actualité à un post LinkedIn publié, depuis une seule application. Critère de réussite : une vraie publication sur LinkedIn, faite depuis l'application en ligne.",
       strategie: [
-        "Un simple bouton pour lancer l'outil : suffisant pour la démonstration, et plus facile à comprendre pour un débutant.",
-        "Une source publique (un flux RSS, c'est la liste des derniers articles d'un site) : aucun mot de passe à configurer.",
-        "Seulement 5 articles et 4 informations par article : moins de bruit, et un outil qui reste lisible.",
-        "Un humain relit avant l'envoi : l'IA peut ajouter des détails absents de la source."
+        "Un code sans bibliothèques externes (Node.js, 0 dépendance) : moins de maintenance, et un démarrage immédiat sur un hébergeur gratuit.",
+        "Airtable comme base de données : comptes, brouillons, actualités et erreurs. L'équipe lit et corrige sans toucher au code.",
+        "La collecte des articles confiée à un scénario Make : l'application n'a plus qu'à lire la table des actualités.",
+        "Un service de comptes tout fait (Clerk) : l'application ne stocke aucun mot de passe.",
+        "LinkedIn seul en V1 : un seul réseau à faire marcher avant d'en ajouter d'autres.",
+        "Gemini pour rédiger, avec un modèle de secours et un quota par utilisateur : la rédaction reste disponible quand le premier modèle est saturé."
       ],
       execution: [
-        "Cadrage du besoin et du public : une équipe formation, des débutants sur n8n (l'outil d'automatisation utilisé).",
-        "Construction du scénario en 7 étapes : un bouton de départ, la lecture du flux d'articles, un tri sur 5 articles, le choix de 4 informations, le regroupement, l'appel à l'IA Gemini, puis la récupération du brouillon.",
-        "Test réel et mesure du temps le 21/10/2026 : 3,3 secondes.",
-        "Rédaction d'un cours en anglais, avec des défis pour s'auto-contrôler et un exemple de test.",
-        "Vidéo d'1 min 35 en animation (8 scènes, voix off, sous-titres anglais)."
+        "29/10 : première version. Fil d'actualités, score de priorité, brouillon de post.",
+        "19/11 : test avec un utilisateur, puis corrections livrées le lendemain.",
+        "20/11 : 6 lots livrés dans la journée. Rédaction, aperçu LinkedIn, brouillons, connexion à LinkedIn, publication réelle, historique.",
+        "26-27/11 : assistant de réglages en 5 étapes, conditions d'utilisation, export et suppression du compte, rédaction et visuels avec Gemini.",
+        "30/11 : table d'erreurs dans Airtable, avec alerte par email sur les erreurs critiques.",
+        "Obstacle : le 30/11, une colonne retirée de la table des actualités bloquait tout le fil. Correction : une colonne manquante est maintenant ignorée et signalée."
       ],
       resultats: {
-        note: "Données au 22/10/2026",
+        note: "Données au 09/12/2026",
         mesures: [
-          { label: "pour générer un brouillon", valeur: "3,3 s" },
-          { label: "coût des outils", valeur: "0 €" },
-          { label: "articles lus par lancement", valeur: "5" }
+          { label: "avant la 1re publication LinkedIn réelle", valeur: "23 jours" },
+          { label: "coût d'hébergement (offre gratuite)", valeur: "0 €" },
+          { label: "lots livrés en une journée (20/11)", valeur: "6" }
         ]
       },
       enseignements: [
-        "Je ne documente que ce que j'ai réellement fait tourner : tout ce qui n'était pas testé a été retiré du cours.",
-        "Une IA peut ajouter des détails qui ne sont pas dans la source : chaque affirmation du brouillon doit être vérifiée.",
-        "Un résultat qui change à chaque lancement se contrôle avec des critères, pas en le comparant à un texte attendu."
+        "Une erreur silencieuse coûte cher : le fil d'actualités est resté vide plusieurs jours sans alerte. La table d'erreurs a révélé une vraie panne dès sa mise en ligne.",
+        "Un service gratuit peut marcher chez soi et échouer en ligne : la traduction gratuite était refusée depuis l'hébergeur. Elle passe maintenant par Gemini.",
+        "Deux outils qui créent la même fiche donnent des doublons : l'application et Make créaient chacun une fiche à l'inscription. L'application fusionne désormais les doublons à chaque lecture."
       ]
     },
     {
