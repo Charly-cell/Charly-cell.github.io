@@ -55,7 +55,7 @@ window.PORTFOLIO = {
       publie: true,
       id: "kairos",
       categorie: "auto",
-      visuel: "",           // optionnel : chemin d'une image du dépôt (ex. "images/kairos.png")
+      visuel: "images/kairos.png",           // optionnel : chemin d'une image du dépôt (ex. "images/kairos.png")
       titre: "Transformer la veille Tech & IA en posts LinkedIn publiés",
       resume: "Une application web qui trie les actualités Tech & IA, conseille le bon moment pour publier et rédige le post LinkedIn avec l'IA.",
       outils: ["Node.js", "Airtable", "Make", "Clerk", "Google Gemini", "Render"],
